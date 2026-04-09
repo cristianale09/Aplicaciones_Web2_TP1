@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1001,
+    "id_usuario": 1,
+    "fecha": "2026-04-01",
+    "total": 23000,
+    "direccion": "Av. Corrientes 1234, Buenos Aires",
+    "entregado": true,
+    "productos": [
+      {
+        "id_producto": 101,
+        "nombre": "Auriculares Bluetooth sony wh500",
+        "precio": 15000,
+        "cantidad": 1
+      },
+      {
+        "id_producto": 103,
+        "nombre": "Mouse Gamer logitech S300",
+        "precio": 8000,
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "id_usuario": 2,
+    "fecha": "2026-04-05",
+    "total": 22000,
+    "direccion": "Av avellaneda 123, Buenos Aires",
+    "entregado": false,
+    "productos": [
+      {
+        "id_producto": 102,
+        "nombre": "Teclado Mecánico genius L1000",
+        "precio": 22000,
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "id_usuario": 1,
+    "fecha": "2026-04-06",
+    "total": 30000,
+    "direccion": "Av. Santa Fe 4567, Buenos Aires",
+    "entregado": true,
+    "productos": [
+      {
+        "id_producto": 101,
+        "nombre": "Auriculares Bluetooth sony wh500",
+        "precio": 15000,
+        "cantidad": 2
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "id_usuario": 3,
+    "fecha": "2026-04-07",
+    "total": 750000,
+    "direccion": "Av. Rivadavia 890, Buenos Aires",
+    "entregado": false,
+    "productos": [
+      {
+        "id_producto": 104,
+        "nombre": "Placa de Video msi 5700",
+        "precio": 750000,
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "id_usuario": 2,
+    "fecha": "2026-04-08",
+    "total": 870000,
+    "direccion": "Belgrano 123, Buenos Aires",
+    "entregado": true,
+    "productos": [
+      {
+        "id_producto": 104,
+        "nombre": "Placa de Video msi 5700",
+        "precio": 750000,
+        "cantidad": 1
+      },
+      {
+        "id_producto": 105,
+        "nombre": "Gabinete Corsair D100",
+        "precio": 120000,
+        "cantidad": 1
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "id_usuario": 1,
+    "fecha": "2026-04-08",
+    "total": 16000,
+    "direccion": "Av. Cabildo 2222, Buenos Aires",
+    "entregado": false,
+    "productos": [
+      {
+        "id_producto": 103,
+        "nombre": "Mouse Gamer logitech S300",
+        "precio": 8000,
+        "cantidad": 2
+      }
+    ]
+  }
+]

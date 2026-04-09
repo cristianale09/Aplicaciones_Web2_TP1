@@ -1,0 +1,47 @@
+[
+  {
+    "id": 101,
+    "nombre": "Auriculares Bluetooth sony wh500",
+    "desc": "Auriculares inalámbricos con cancelación de ruido",
+    "precio": 15000,
+    "imagen": " auricularesSonyWh500.jpg",
+    "stock": 25,
+    "disponible": true
+  },
+  {
+    "id": 102,
+    "nombre": "Teclado Mecánico genius L1000",
+    "desc": "Teclado RGB con switches blue",
+    "precio": 22000,
+    "imagen": "tecladoGeniusL1000.jpg",
+    "stock": 30,
+    "disponible": true
+  },
+  {
+    "id": 103,
+    "nombre": "Mouse Gamer logitech S300",
+    "desc": "Mouse ergonómico con alta precisión",
+    "precio": 8000,
+    "imagen": "mouseLogitechS300.jpg",
+    "stock": 0,
+    "disponible": false
+  },
+  {
+    "id": 104,
+    "nombre": "Placa de Video msi 5700",
+    "desc": "placa de video para juegos ultima generacion 1080p",
+    "precio": 750000,
+    "imagen": "placaVideoMSI5700.jpg",
+    "stock": 5,
+    "disponible": true
+  },
+  {
+    "id": 105,
+    "nombre": "Gabinete Corsair D100",
+    "desc": "Gabinete gamer corsarir RGB",
+    "precio": 120000,
+    "imagen": "gabineteCorsairD100.jpg",
+    "stock": 10,
+    "disponible": true
+  }
+]
